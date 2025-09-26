@@ -1,0 +1,202 @@
+[
+{
+"id": 1,
+"name": "Cotton Shirt",
+"category": "men",
+"subCategory": "Topwear",
+"price": 1999,
+"discountedPrice": 999,
+"description": "Soft cotton shirt, breathable and stylish.",
+"image": "https://source.unsplash.com/400x400/?shirt,men"
+},
+{
+"id": 2,
+"name": "Denim Jeans",
+"category": "men",
+"subCategory": "Bottomwear",
+"price": 2499,
+"discountedPrice": 1499,
+"description": "Slim fit denim jeans for casual outings.",
+"image": "https://source.unsplash.com/400x400/?jeans,men"
+},
+{
+"id": 3,
+"name": "Leather Jacket",
+"category": "men",
+"subCategory": "Topwear",
+"price": 5999,
+"discountedPrice": 3999,
+"description": "Premium leather jacket for a rugged look.",
+"image": "https://i.pinimg.com/474x/7e/3d/44/7e3d445d47fc13b8ce863026428bd200.jpg"
+},
+{
+"id": 4,
+"name": "Sports Shoes",
+"category": "men",
+"subCategory": "Footwear",
+"price": 2999,
+"discountedPrice": 1799,
+"description": "Lightweight running shoes with cushioned sole.",
+"image": "https://source.unsplash.com/400x400/?shoes,sports"
+},
+{
+"id": 5,
+"name": "Formal Trousers",
+"category": "men",
+"subCategory": "Bottomwear",
+"price": 1999,
+"discountedPrice": 1299,
+"description": "Perfect for office wear with a slim fit design.",
+"image": "https://source.unsplash.com/400x400/?trousers,formal"
+},
+{
+"id": 6,
+"name": "Summer Dress",
+"category": "women",
+"subCategory": "Topwear",
+"price": 2299,
+"discountedPrice": 1299,
+"description": "Floral print summer dress, light and breezy.",
+"image": "https://source.unsplash.com/400x400/?dress,women"
+},
+{
+"id": 7,
+"name": "Silk Saree",
+"category": "women",
+"subCategory": "Topwear",
+"price": 4999,
+"discountedPrice": 2999,
+"description": "Elegant silk saree with rich embroidery.",
+"image": "https://source.unsplash.com/400x400/?saree,women"
+},
+{
+"id": 8,
+"name": "Handbag",
+"category": "women",
+"subCategory": "Topwear",
+"price": 1999,
+"discountedPrice": 1299,
+"description": "Trendy leather handbag with spacious compartments.",
+"image": "https://source.unsplash.com/400x400/?handbag,women"
+},
+{
+"id": 9,
+"name": "Heels",
+"category": "women",
+"subCategory": "Footwear",
+"price": 2599,
+"discountedPrice": 1599,
+"description": "Comfortable high heels for party wear.",
+"image": "https://source.unsplash.com/400x400/?heels,women"
+},
+{
+"id": 10,
+"name": "Kurti Set",
+"category": "women",
+"subCategory": "Topwear",
+"price": 1899,
+"discountedPrice": 1099,
+"description": "Cotton kurti with palazzo, ethnic and stylish.",
+"image": "https://source.unsplash.com/400x400/?kurti,women"
+},
+{
+"id": 11,
+"name": "T-Shirt",
+"category": "kids",
+"subCategory": "Topwear",
+"price": 899,
+"discountedPrice": 499,
+"description": "Cartoon print cotton t-shirt for kids.",
+"image": "https://source.unsplash.com/400x400/?tshirt,kids"
+},
+{
+"id": 12,
+"name": "Shorts",
+"category": "kids",
+"subCategory": "Bottomwear",
+"price": 699,
+"discountedPrice": 399,
+"description": "Soft cotton shorts, perfect for playtime.",
+"image": "https://source.unsplash.com/400x400/?shorts,kids"
+},
+{
+"id": 13,
+"name": "Kids Dress",
+"category": "kids",
+"subCategory": "Topwear",
+"price": 1299,
+"discountedPrice": 799,
+"description": "Colorful frock for birthday and casual wear.",
+"image": "https://source.unsplash.com/400x400/?dress,kids"
+},
+{
+"id": 14,
+"name": "School Bag",
+"category": "kids",
+"subCategory": "Topwear",
+"price": 1599,
+"discountedPrice": 999,
+"description": "Lightweight school bag with cartoon prints.",
+"image": "https://source.unsplash.com/400x400/?schoolbag,kids"
+},
+{
+"id": 15,
+"name": "Sports Shoes",
+"category": "kids",
+"subCategory": "Footwear",
+"price": 1999,
+"discountedPrice": 1199,
+"description": "Comfortable sports shoes with strong grip.",
+"image": "https://source.unsplash.com/400x400/?shoes,kids"
+},
+{
+"id": 16,
+"name": "Polo T-Shirt",
+"category": "men",
+"subCategory": "Topwear",
+"price": 1499,
+"discountedPrice": 899,
+"description": "Casual polo t-shirt for daily wear.",
+"image": "https://source.unsplash.com/400x400/?polo,shirt"
+},
+{
+"id": 17,
+"name": "Ethnic Kurta",
+"category": "men",
+"subCategory": "Topwear",
+"price": 2299,
+"discountedPrice": 1399,
+"description": "Traditional kurta for festive occasions.",
+"image": "https://source.unsplash.com/400x400/?kurta,men"
+},
+{
+"id": 18,
+"name": "Jumpsuit",
+"category": "women",
+"subCategory": "Topwear",
+"price": 2499,
+"discountedPrice": 1499,
+"description": "Trendy jumpsuit with modern cuts.",
+"image": "https://source.unsplash.com/400x400/?jumpsuit,women"
+},
+{
+"id": 19,
+"name": "Leggings",
+"category": "women",
+"subCategory": "Bottomwear",
+"price": 999,
+"discountedPrice": 599,
+"description": "Stretchable leggings for daily comfort.",
+"image": "https://source.unsplash.com/400x400/?leggings,women"
+},
+{
+"id": 20,
+"name": "Kids Jacket",
+"category": "kids",
+"subCategory": "Topwear",
+"price": 2199,
+"discountedPrice": 1299,
+"description": "Warm winter jacket for kids with hood.",
+"image": "https://source.unsplash.com/400x400/?jacket,kids"
+}
+]

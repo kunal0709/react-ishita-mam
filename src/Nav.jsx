@@ -1,30 +1,24 @@
-//  defualt export
+ import React from 'react'
+import Mycontext from './Context/MyContext'
+
+ 
+ function Nav() {
+    const {toggle,setToggle}=useContext(Mycontext)
+return (
+    <div>
+    <nav>
+        <button onClick={()=>{
+        setToggle(!toggle)
+        }}> switch there</button>
+    </nav>
+</div>
+   )
+ }
+ 
+ export default Nav
+ 
 
 
- export default function Nav(props){
-    props.getData("value","dice")
-return ( 
-        // <h4> Navbar</h4>
-        <div>
-            hello ,{props.name}
-        </div>
-)
-}
-
-export default function Nav(){
-    return (
-        <div>
-            <button> </button>
-          
-        </div>
-    )
-}
-
- //modular export
 
 
-export function Button(){
-    return(
-        <button> click here </button>
-)
-}
+
